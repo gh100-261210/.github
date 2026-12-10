@@ -1,0 +1,6 @@
+{
+  "name": "Org CI",
+  "description": "Standard build for the GH-100 demo organization. Calls the shared reusable workflow.",
+  "iconName": "octicon rocket",
+  "categories": ["Automation"]
+}
