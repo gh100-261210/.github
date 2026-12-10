@@ -1,0 +1,14 @@
+name: Org CI
+
+on:
+  push:
+    branches: [ $default-branch ]
+  pull_request:
+    branches: [ $default-branch ]
+
+jobs:
+  build:
+    # Replace <org> with your organization name before committing.
+    uses: gh100-261210/shared-workflows/.github/workflows/reusable-build.yml@main
+    with:
+      greeting: Built with the organization template
